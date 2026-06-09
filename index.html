@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AKI様 商談トークスクリプト｜夜レジ</title>
+<style>
+  :root{
+    --navy:#14233f;
+    --navy2:#1f3358;
+    --gold:#c9a45c;
+    --gold-soft:#f3ead6;
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --line:#e5e8ee;
+    --ink:#1c2533;
+    --muted:#6b7587;
+    --serif-bg:#f4f7fc;
+    --warn-bg:#fbf3e2;
+    --ok:#1f8a5b;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+    padding-bottom:60px;
+  }
+  header{
+    background:linear-gradient(135deg,var(--navy),var(--navy2));
+    color:#fff;padding:18px 16px 14px;position:sticky;top:0;z-index:50;
+    box-shadow:0 2px 12px rgba(0,0,0,.18);
+  }
+  header .ttl{font-size:1.15rem;font-weight:700;letter-spacing:.02em;}
+  header .ttl b{color:var(--gold);}
+  header .sub{font-size:.78rem;color:#c7d0e0;margin-top:3px;}
+  nav{
+    display:flex;gap:6px;overflow-x:auto;padding:10px 2px 2px;margin-top:8px;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  }
+  nav::-webkit-scrollbar{display:none;}
+  nav a{
+    flex:0 0 auto;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;
+    font-size:.8rem;padding:6px 11px;border-radius:999px;border:1px solid rgba(201,164,92,.45);
+    white-space:nowrap;font-weight:600;
+  }
+  nav a:active{background:var(--gold);color:var(--navy);}
+  main{max-width:680px;margin:0 auto;padding:16px 14px 40px;}
+  .lead{
+    background:var(--gold-soft);border:1px solid var(--gold);border-radius:14px;
+    padding:13px 15px;font-size:.9rem;color:#5a4a26;margin-bottom:20px;
+  }
+  .lead b{color:var(--navy);}
+  section{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:18px 16px;margin-bottom:16px;scroll-margin-top:140px;
+    box-shadow:0 1px 3px rgba(20,35,63,.05);
+  }
+  h2{
+    font-size:1.08rem;margin:0 0 4px;color:var(--navy);display:flex;align-items:center;gap:9px;
+  }
+  h2 .num{
+    background:var(--navy);color:var(--gold);min-width:30px;height:30px;border-radius:9px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:800;
+  }
+  h2 .time{margin-left:auto;font-size:.72rem;color:var(--muted);font-weight:500;}
+  .say{
+    background:var(--serif-bg);border-left:4px solid var(--navy);border-radius:0 10px 10px 0;
+    padding:13px 14px;margin:12px 0;font-size:1.04rem;line-height:1.95;color:#16233c;
+    white-space:pre-line;
+  }
+  .say .q{color:var(--navy);font-weight:700;}
+  .dir{
+    background:var(--warn-bg);border:1px dashed var(--gold);border-radius:10px;
+    padding:10px 12px;margin:10px 0;font-size:.86rem;color:#6e5520;line-height:1.7;
+  }
+  .dir::before{content:"💡 ";}
+  ul.q{margin:10px 0;padding-left:20px;}
+  ul.q li{margin:5px 0;font-size:.95rem;}
+  .branch{margin:14px 0 4px;}
+  .branch .tag{
+    display:inline-block;font-size:.8rem;font-weight:800;padding:4px 11px;border-radius:8px;margin-bottom:2px;
+  }
+  .tag.a{background:#e3f2ea;color:var(--ok);border:1px solid #b8dcc6;}
+  .tag.b{background:#fdeceb;color:#c0392b;border:1px solid #f1c9c4;}
+  .opt{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:.93rem;
+  }
+  .opt .n{font-weight:800;color:var(--navy);}
+  .opt.reco{border:1.5px solid var(--gold);background:#fffdf6;}
+  .opt.reco::after{content:" ★イチオシ";color:var(--gold);font-weight:800;font-size:.8rem;}
+  .charm section,.charm{}
+  .charm-item{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);
+    border-radius:0 10px 10px 0;padding:11px 13px;margin:9px 0;
+  }
+  .charm-item .when{font-size:.8rem;color:var(--muted);font-weight:700;display:block;margin-bottom:4px;}
+  .charm-item .line{font-size:1rem;color:#16233c;font-weight:600;}
+  .charm-item.best{border-left-color:var(--navy);background:var(--serif-bg);}
+  .charm-item.best .when{color:var(--navy);}
+  .apology{border-color:#d9c08a;background:#fffdf7;}
+  .footer{
+    text-align:center;color:var(--muted);font-size:.78rem;margin-top:24px;padding-top:10px;
+  }
+  .totop{
+    position:fixed;right:14px;bottom:16px;background:var(--navy);color:var(--gold);
+    width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    text-decoration:none;font-size:1.2rem;box-shadow:0 3px 10px rgba(0,0,0,.25);z-index:40;border:1px solid var(--gold);
+  }
+  .fire{font-size:1.3rem;}
+</style>
+</head>
+<body>
+<header>
+  <div class="ttl"><b>AKI様</b> 商談トークスクリプト</div>
+  <div class="sub">6/9(火) 11:00〜 ヒアリング兼打ち合わせ ／ 担当：籏崎</div>
+  <nav>
+    <a href="#s1">①開始</a>
+    <a href="#s2">②ヒアリング</a>
+    <a href="#s3">③demo橋渡し</a>
+    <a href="#s4">④顧客カルテ</a>
+    <a href="#s5">⑤情報の不安</a>
+    <a href="#s6">⑥バグ/SU</a>
+    <a href="#s7">⑦カスタム判定</a>
+    <a href="#s8">⑧クロージング</a>
+    <a href="#s9">⑨締め</a>
+    <a href="#charm">🛟お守り</a>
+  </nav>
+</header>
+
+<main>
+  <div class="lead">
+    <b>今日の作戦：</b>「誠実さ × 実物の安心感」で攻める。心配性なAKIさんは、細かく答えるほど信頼してくれる。<br>
+    流れ＝<b>軽いヒアリング → システムdemo（既存スクリプト）→ 本ヒアリング → 着地</b>。<br>
+    <span style="font-size:.82rem;color:#8a7338;">※「 」＝そのまま喋るセリフ ／ 💡＝ディレクション（やること・注意）</span>
+  </div>
+
+  <section id="s1">
+    <h2><span class="num">①</span>オープニング<span class="time">〜2分</span></h2>
+    <div class="say"><span class="q">「AKI様、本日はお時間いただきありがとうございます！担当させていただきます、籏崎(ハタザキ)と申します。どうぞよろしくお願いいたします。
+
+本日はまず、簡単にお店のことを少しお伺いして、そのあと実際の夜レジの画面をお見せしながらご説明します。そのうえで、AKI様のやりたいことに対して、どこまで標準で対応できるか、何かカスタマイズが必要か、を一緒に確認していく流れで進めさせてください。
+
+途中で気になったところは、どんな細かいことでも遠慮なく止めて聞いてくださいね！今日はじっくりいきましょう。」</span></div>
+    <div class="dir">心配性な人は"今日の地図"が見えると落ち着く。最初に流れを宣言＋「細かく聞いてOK」と許可を出すのがキモ。</div>
+  </section>
+
+  <section id="s2">
+    <h2><span class="num">②</span>軽いヒアリング<span class="time">5〜10分</span></h2>
+    <div class="say"><span class="q">「ではまず、お店のことを少しだけ教えてください。」</span></div>
+    <ul class="q">
+      <li>業態はどんなお店でしょうか？</li>
+      <li>席数やキャスト・スタッフさんの人数は、だいたいどのくらいですか？</li>
+      <li>今は何かレジや管理の仕組みを使われていますか？（紙・他社POSなど）</li>
+      <li>その中で"これだけは絶対こうしたい""今一番困っている"ところはありますか？</li>
+    </ul>
+    <div class="dir">顧客管理重視は分かってるので、ここで一歩踏み込む↓</div>
+    <div class="say"><span class="q">「特に顧客管理のところは、しっかりやりたいとお考えですか？このあとの画面でも、そこを中心にお見せしますね。」</span></div>
+  </section>
+
+  <section id="s3">
+    <h2><span class="num">③</span>demoへの橋渡し<span class="time">→既存台本</span></h2>
+    <div class="say"><span class="q">「ありがとうございます、イメージがつかめました！
+それでは実際の画面をお見せします。AKI様が気にされている顧客管理を中心に、会計、お給料の計算まで、ひと通りの流れをご覧いただきますね。」</span></div>
+    <div class="dir">ここから既存のシステム説明スクリプトへ。見せる順は <b>顧客管理→会計→給与</b> でAKIさんの関心順に。</div>
+  </section>
+
+  <section id="s4" class="apology">
+    <h2><span class="num">④</span>顧客カルテの正直説明<span class="time">信頼の山場</span></h2>
+    <div class="say"><span class="q">「ここで1点、先日お電話でもお伝えした件を、改めて正直にお話しさせてください。
+
+ホームページで"顧客カルテ"としてご案内している、来店履歴や好みのドリンクの記録、ワンタップ呼び出しといった機能なのですが——実は今、不具合が見つかりまして、一時的に公開を停止しております。ご案内と違う状態になっていて、大変申し訳ございません。
+
+ただ、復旧に向けて今まさに対応を進めておりまして、見通しが立ち次第、必ず正確にお伝えします。
+
+そのうえでなんですが、AKI様が顧客管理でやりたいことを詳しく聞かせていただけたら、今ある機能でどう実現できるか、代わりの運用も含めて一緒に考えさせてください！ここは絶対に一緒に形にしたいところなので。」</span></div>
+    <div class="dir">謝罪部分は「！」なしで真摯に。そのあと前向きに着地。心配性な人ほど"隠さない人"を信用する。今日の信頼の山場！</div>
+  </section>
+
+  <section id="s5">
+    <h2><span class="num">⑤</span>顧客情報の不安への受け答え</h2>
+    <div class="say"><span class="q">「顧客情報の管理について、ご心配な点もあるかと思います。
+
+データは、AmazonのAWSという、大手企業も使っている信頼性の高いサーバーで管理しています。サーバー経由で情報が外に漏れる、といったリスクはほとんどありませんので、安心してお使いいただけます。」</span></div>
+    <div class="dir">もっと技術的に詰められて即答できないところは「正確にお答えしたいので、確認して改めてご連絡しますね」で持ち帰る。憶測で答えないこと——後で覆る方が心配性な人には致命傷。</div>
+  </section>
+
+  <section id="s6">
+    <h2><span class="num">⑥</span>バグ・スタートアップ不安への受け答え</h2>
+    <div class="say"><span class="q">「弊社のことも正直にお話ししますね。夜レジは先月、5月1日にリリースしたばかりのサービスで、今ご契約いただいている店舗さんは10店舗ほどです。
+
+立ち上げ当初はやはり不具合もいろいろ出ました。ただ、契約店舗の皆さんに協力いただきながら改善を重ねて、今は8〜9割がた解消しています。残りも、現場の声を聞きながらどんどん良くしている最中です。
+
+むしろ新しいサービスだからこそ、AKI様の"こうしてほしい"を反映しやすい、というのも正直あります。一緒に育てていけたら嬉しいです！」</span></div>
+    <div class="dir">スタートアップを"弱み"じゃなく"柔軟・一緒に作れる強み"に変換。</div>
+  </section>
+
+  <section id="s7">
+    <h2><span class="num">⑦</span>本ヒアリング（カスタマイズ判定）</h2>
+    <div class="say"><span class="q">「実際の画面をご覧いただいた上で、改めてお伺いします。"これは今のままで使えそう""ここはこうしたい"を、一つずつ教えてください。」</span></div>
+    <div class="dir">要望が出るたびに頭の中で仕分け：<br>
+    ・標準でできる →「それ、標準でできます！」<br>
+    ・設定で対応できる →「設定でいけますね」<br>
+    ・標準にない →「そこはカスタマイズが必要になりそうです」とメモ<br>
+    迷ったら「持ち帰って確認します」。ここでも嘘をつかない。</div>
+  </section>
+
+  <section id="s8">
+    <h2><span class="num">⑧</span>クロージング（16日の着地）</h2>
+
+    <div class="branch">
+      <span class="tag a">▼ カスタマイズなしパターン</span>
+    </div>
+    <div class="say"><span class="q">「お伺いした内容なら、特別なカスタマイズは必要なさそうです、標準機能でいけます！
+であれば設定作業は今週中に完了できる見込みなので、6月16日のオープンには余裕を持って間に合います。
+このまま進めてよろしければ、ご契約のお手続きをご案内しますね！」</span></div>
+
+    <div class="branch" style="margin-top:18px;">
+      <span class="tag b">▼ カスタマイズあり・16日厳しいパターン</span>
+    </div>
+    <div class="say"><span class="q">「お伺いした中で、◯◯の部分はカスタマイズが必要になりそうです。正直にお伝えすると、それを含めると6月16日のオープンには間に合わない可能性が高いです。
+
+そこで、進め方を3つ提案させてください。」</span></div>
+    <div class="opt reco"><span class="n">①</span> 16日は標準機能でオープンして、カスタマイズは後日アップデートで追加。オープン日は守りつつ、機能は追って実現する形です。</div>
+    <div class="opt"><span class="n">②</span> オープン日を少し後ろにずらして、カスタマイズも含めて完成させてからスタート。</div>
+    <div class="opt"><span class="n">③</span> カスタマイズしたい内容を、今ある機能と運用の工夫でカバーできないか一緒に探す。</div>
+    <div class="say"><span class="q">「AKI様としては、"16日のオープンを最優先"か、"機能をフルで揃えてから"か、どちらのお気持ちが近いですか？それに合わせて決めましょう！」</span></div>
+    <div class="dir">選択肢を出して相手に決めてもらう。①を軽く推す。「間に合いません」だけで終わらせず"一緒に解決する人"に見せる。</div>
+  </section>
+
+  <section id="s9">
+    <h2><span class="num">⑨</span>締め</h2>
+    <div class="say"><span class="q">「本日はありがとうございました！
+今日お伺いした内容を整理して、（カスタマイズの要否／スケジュール）を改めてご連絡します。
+ご不明点はいつでもこの公式LINEにご連絡ください。担当の籏崎が責任を持って対応します。引き続きよろしくお願いいたします！」</span></div>
+  </section>
+
+  <section id="charm" class="charm">
+    <h2>🛟 困った時の"お守りフレーズ"</h2>
+    <div class="charm-item">
+      <span class="when">不安そう／沈黙したら</span>
+      <span class="line">「どんな細かいことでも大丈夫です、気になるところ全部聞いてくださいね」</span>
+    </div>
+    <div class="charm-item">
+      <span class="when">即答できない時</span>
+      <span class="line">「正確にお答えしたいので、そこは確認して改めてご連絡しますね」</span>
+    </div>
+    <div class="charm-item best">
+      <span class="when">不安が強そうな時（最強フレーズ）</span>
+      <span class="line">「新しいサービスなので、不安なお気持ちは当然だと思います。だからこそ、隠さず全部お話ししますね」</span>
+    </div>
+  </section>
+
+  <div class="footer">
+    <span class="fire">🔥</span> いってらっしゃい、頑張って！<br>
+    AKI様 商談トークスクリプト ／ 夜レジ ／ 担当：籏崎
+  </div>
+</main>
+
+<a href="#" class="totop" aria-label="トップへ">↑</a>
+</body>
+</html>
